@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOCI Design Studio — Digital Excellence Proposal | Web Vanguard</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #0A0A0A;
+      --text: #F5F3EF;
+      --accent: #C4A882;
+      --muted: #8B8B8B;
+      --border: #1A1A1A;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 48px 6%;
+      margin-bottom: 64px;
+    }
+
+    .logo {
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+      color: var(--accent);
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 300;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 600px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 6%;
+      margin-bottom: 120px;
+    }
+
+    section {
+      margin-bottom: 80px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 400;
+      margin-bottom: 24px;
+      letter-spacing: -0.01em;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      font-weight: 400;
+      margin-bottom: 16px;
+      margin-top: 24px;
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 16px;
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    .problem-box {
+      background: rgba(196, 168, 130, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 24px;
+      margin: 32px 0;
+    }
+
+    ul {
+      margin-left: 24px;
+      margin-bottom: 16px;
+    }
+
+    li {
+      margin-bottom: 12px;
+    }
+
+    .solution {
+      background: rgba(196, 168, 130, 0.05);
+      padding: 32px;
+      border: 1px solid var(--border);
+      margin: 32px 0;
+    }
+
+    .deliverables {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+      margin: 32px 0;
+    }
+
+    .deliverable {
+      background: rgba(196, 168, 130, 0.04);
+      border: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .deliverable h4 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .deliverable p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 32px 0;
+    }
+
+    .pricing-table th,
+    .pricing-table td {
+      padding: 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pricing-table th {
+      background: rgba(196, 168, 130, 0.08);
+      font-weight: 500;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+    }
+
+    .pricing-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .demo-link {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--bg);
+      padding: 16px 32px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin: 32px 0;
+      transition: opacity 0.3s;
+    }
+
+    .demo-link:hover {
+      opacity: 0.9;
+    }
+
+    .cta-section {
+      background: rgba(196, 168, 130, 0.08);
+      border: 1px solid var(--accent);
+      padding: 48px;
+      text-align: center;
+      margin-top: 80px;
+    }
+
+    .cta-section h2 {
+      border: none;
+      padding: 0;
+      margin-bottom: 16px;
+      font-size: 2rem;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      margin-top: 32px;
+      flex-wrap: wrap;
+    }
+
+    .cta-btn {
+      padding: 14px 28px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: all 0.3s;
+      border: 1px solid var(--accent);
+    }
+
+    .cta-btn.primary {
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    .cta-btn.primary:hover {
+      opacity: 0.9;
+    }
+
+    .cta-btn.secondary {
+      color: var(--accent);
+    }
+
+    .cta-btn.secondary:hover {
+      background: rgba(196, 168, 130, 0.1);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 48px 6%;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .value-metric {
+      display: inline-block;
+      background: rgba(196, 168, 130, 0.08);
+      padding: 16px 24px;
+      margin: 8px;
+      border-radius: 2px;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.4rem; }
+      .deliverables { grid-template-columns: 1fr; }
+      .cta-buttons { flex-direction: column; }
+      .cta-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Web Vanguard</div>
+    <h1>LOCI Design Studio</h1>
+    <p class="subtitle">Digital Excellence for Architecture & Interior Design Studios — Positioning Your Practice to Attract High-Value Clients Online</p>
+  </header>
+
+  <main>
+    <!-- The Problem -->
+    <section>
+      <h2>The Problem: Authority Without Visibility</h2>
+      <p>
+        LOCI is a respected design studio with a strong reputation in the architecture community. Your work is world-class. But when a property developer, hospitality brand, or commercial client searches for an architecture firm on Google, they don't find you consistently. Here's why it matters:
+      </p>
+
+      <div class="problem-box">
+        <h3>The Gap</h3>
+        <p>
+          Right now, your ideal clients search:
+        </p>
+        <ul>
+          <li>"Architecture firm Dubai commercial"</li>
+          <li>"Luxury villa design UAE"</li>
+          <li>"Interior design studio hospitality Dubai"</li>
+        </ul>
+        <p>
+          <strong>They search for you. They find your competitors instead.</strong>
+        </p>
+        <p>
+          This isn't a reflection on your work. It's a reflection on your online presence. A beautiful website and social media visibility don't equal searchability.
+        </p>
+      </div>
+
+      <h3>What This Costs You</h3>
+      <ul>
+        <li><strong>Lost leads.</strong> Developers and brands researching studios never see you.</li>
+        <li><strong>Competitive disadvantage.</strong> Newer firms with stronger digital presence appear more authoritative to decision-makers who search first.</li>
+        <li><strong>Longer sales cycles.</strong> You're relying purely on referrals and networking instead of inbound inquiries from pre-qualified leads.</li>
+        <li><strong>Missed revenue.</strong> Each client project is AED 2M+. Missing one due to search visibility is significant.</li>
+      </ul>
+    </section>
+
+    <!-- The Solution -->
+    <section>
+      <h2>The Solution: Become Findable</h2>
+      <p>
+        We redesign your digital presence to solve three core problems:
+      </p>
+
+      <div class="solution">
+        <h3>1. Searchability</h3>
+        <p>
+          Your website needs to rank for the exact searches your ideal clients use. Not generic "architecture" keywords—specific, high-intent searches like "commercial architecture Dubai" or "luxury residential design UAE."
+        </p>
+
+        <h3>2. Authority</h3>
+        <p>
+          Your portfolio tells stories, not just shows images. Each project includes the strategic challenge, your approach, and the business results. This builds trust with developers and brands who are evaluating studios.
+        </p>
+
+        <h3>3. Conversion</h3>
+        <p>
+          When a prospect finds you, contacting you is one click away. WhatsApp button, email form, phone in header. No friction.
+        </p>
+      </div>
+    </section>
+
+    <!-- What's Included -->
+    <section>
+      <h2>What's Included</h2>
+
+      <h3>New Design-Led Website</h3>
+      <ul>
+        <li><strong>Editorial portfolio layout</strong> — projects organized by type (residential, commercial, hospitality) and region</li>
+        <li><strong>Case study depth</strong> — each project includes challenge, approach, outcome, budget range, timeline</li>
+        <li><strong>Direct contact paths</strong> — WhatsApp floating button, contact form, email in header and footer</li>
+        <li><strong>Mobile-first design</strong> — responsive across all devices (developers research on mobile)</li>
+      </ul>
+
+      <h3>SEO Foundation</h3>
+      <ul>
+        <li><strong>Hyperlocal optimization</strong> — content optimized for "architecture Dubai," "villa design," "interior design DIFC"</li>
+        <li><strong>Schema markup</strong> — Google understands you're a ProfessionalService/ArchitectureService</li>
+        <li><strong>Blog strategy</strong> — 2–3 pieces per month on topics your clients search for (e.g., "Designing High-Rise Commercial in Dubai," "Luxury Villa Design Trends")</li>
+      </ul>
+
+      <h3>Lead Capture</h3>
+      <ul>
+        <li><strong>Google Business Profile optimization</strong> — with project posts and regular updates</li>
+        <li><strong>Contact form integration</strong> — every project and page has a clear CTA</li>
+        <li><strong>WhatsApp integration</strong> — leads can reach you instantly</li>
+      </ul>
+
+      <div class="deliverables">
+        <div class="deliverable">
+          <h4>Redesigned Website</h4>
+          <p>Editorial layout, optimized for search and conversion</p>
+        </div>
+        <div class="deliverable">
+          <h4>SEO Foundation</h4>
+          <p>Hyperlocal keywords, schema markup, blogging strategy</p>
+        </div>
+        <div class="deliverable">
+          <h4>Direct Contact</h4>
+          <p>WhatsApp, email, form — all prominently placed</p>
+        </div>
+        <div class="deliverable">
+          <h4>Google Optimization</h4>
+          <p>Business Profile setup, local search readiness</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Demo -->
+    <section>
+      <h2>What This Looks Like: Live Demo</h2>
+      <p>
+        We've built a reference design for an architecture studio called Atelier Forma. It's the same aesthetic, structure, and strategy we'd apply to LOCI:
+      </p>
+      <a href="https://atelier-forma-three.vercel.app" target="_blank" class="demo-link">View the Demo →</a>
+      <p style="margin-top: 24px; color: var(--muted); font-size: 14px;">
+        Notice: Full-width editorial layout • Clear project categorization • WhatsApp + email visible everywhere • Mobile-first design • Case study depth
+      </p>
+    </section>
+
+    <!-- ROI -->
+    <section>
+      <h2>Why This Matters: The Math</h2>
+      <p>
+        Let's say LOCI takes on 2 new projects per year at an average AED 2.5M engagement.
+      </p>
+      <p>
+        Right now, 80% of those projects come through referrals. 20% through inbound search and networking.
+      </p>
+      <p>
+        With proper digital positioning, you could shift inbound to 40%—meaning one additional project per year that comes directly from Google, without networking or referral.
+      </p>
+
+      <div style="background: rgba(196, 168, 130, 0.08); padding: 24px; margin: 32px 0; border-left: 3px solid var(--accent);">
+        <div class="value-metric">1 Additional Project</div>
+        <div class="value-metric">AED 2.5M Revenue</div>
+        <div class="value-metric">vs AED 40K Website Cost = 62x ROI Year 1</div>
+      </div>
+
+      <p>
+        And that's conservative. The real benefit is reliability—having a consistent pipeline that doesn't depend on relationships or luck.
+      </p>
+    </section>
+
+    <!-- Pricing -->
+    <section>
+      <h2>Investment</h2>
+      <table class="pricing-table">
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>What's Included</th>
+            <th>Price</th>
+            <th>Timeline</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Foundation</strong></td>
+            <td>Website redesign + SEO setup + Google Business Profile</td>
+            <td class="price">AED 28,000</td>
+            <td>4 weeks</td>
+          </tr>
+          <tr>
+            <td><strong>Growth</strong></td>
+            <td>Foundation + Blog strategy (3 months of content)</td>
+            <td class="price">AED 38,000</td>
+            <td>4 weeks</td>
+          </tr>
+          <tr>
+            <td><strong>Premium</strong></td>
+            <td>Growth + 6 months ongoing optimization + quarterly strategy reviews</td>
+            <td class="price">AED 55,000</td>
+            <td>4 weeks + 6 months support</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <strong>Next Steps:</strong> 50% upfront to begin design and SEO research. 50% upon launch.
+      </p>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <h2>Let's Talk</h2>
+      <p>
+        LOCI's work deserves an online presence that reflects its authority. Let's build one.
+      </p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/971501234567?text=Hi%20Web%20Vanguard%2C%20I%27m%20interested%20in%20discussing%20digital%20positioning%20for%20LOCI%20Design%20Studio." target="_blank" class="cta-btn primary">WhatsApp</a>
+        <a href="mailto:hello@webvanguard.co?subject=LOCI%20Design%20Studio%20Proposal" class="cta-btn primary">Email</a>
+        <a href="https://webvanguard.co/blog/how-architecture-interior-design-studios-get-more-clients" target="_blank" class="cta-btn secondary">Read Our Insights</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Web Vanguard — Digital Growth for Design Studios</p>
+    <p>© 2026 Web Vanguard. All rights reserved.</p>
+  </footer>
+</body>
+</html>
